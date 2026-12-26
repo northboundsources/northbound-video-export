@@ -1,0 +1,98 @@
+TF15 FOOTAGE REQUEST (Terrafile only) - "Russia Threatened Lithuania… 3 Escape Routes Are Already Drawn"
+
+FOR MUSE
+- Upload to the Drive parent folder in a new subfolder "TF15". Pictures go in "TF15_PNG". Add 00_SOURCES.txt: file name, link, channel, date.
+- Best quality available (1080p or higher). Whole videos are fine; we cut them here.
+- Do not use any clip from Northbound folders, above all not from the Kaliningrad airlift video.
+- No clips with a big news logo or burned-in subtitles in the middle. Small corner logos are fine, we crop them.
+- No clips from other explainer channels (maps, AI voices). Only real footage.
+
+*** ORIGINAL SPEAKERS (the person speaks, our voice stops) - 1 to 2 s extra before and after ***
+CLIP1  Maria Zakharova, 24 Dec 2026, the part about Lithuania and Kaliningrad ("absolutely unacceptable… deliberate hostile act"). MOST IMPORTANT
+       Russian:  https://www.youtube.com/watch?v=mqVzSrmCO-4     English voice:  https://www.youtube.com/watch?v=zfA8WlYGrdo
+CLIP2  Kęstutis Budrys, 17 Dec 2026, LRT interview, "transit is one of our fangs" (lrt.lt)
+CLIP3  Daniil Mukhametov tells how he jumped (9:13)     https://www.youtube.com/watch?v=pCEZbFInb4Q
+CLIP4  Putin, 10 Dec 2026, press conference, on Kaliningrad (kremlin.ru)
+CLIP5  Žygimantas Solovjovas or Mayor Valdas Benkunskas on the Vilnius evacuation plan
+
+*** MUST HAVE - THE REAL PEOPLE AND PLACES ***
+1  Eglė Bačinskienė and the drone class in Kybartai: video and photos on the LRT page, 24 Dec 2026
+   https://www.lrt.lt/naujienos/lietuvoje/2/3151154/vilnieciai-labiau-nerimauja-kybartu-gyventojai-ruosia-dronus-mokosi-gyventi-itampoje
+   Also: Facebook pages of the Kybartai library, "Kybartų jaunimas" and the Riflemen's 402nd company
+2  Kybartai today, residents, border, trucks (23:20)    https://www.youtube.com/watch?v=g0DDGpHApD8
+3  Kybartai, border guards at work (23:12)              https://www.youtube.com/watch?v=GmA5n6tl44E
+4  Kybartai from the air (6:34)                         https://www.youtube.com/watch?v=4bbEaN0800o
+5  Daniil, second report (2:57)                         https://www.youtube.com/watch?v=nthpyRqFLF8
+6  Police search for Daniil, June 2025: helicopter, dogs, Lithuanian Police / VSAT video or photos
+7  Moscow-Kaliningrad train, inside, whole trip (1:30:24)   https://www.youtube.com/watch?v=2Mei1YJsg7I
+8  Train arriving at Kybartai (1:51)                    https://www.youtube.com/watch?v=HY7ENbjXlaM
+9  Border by train, Chernyshevskoye to Kybartai (5:36)  https://www.youtube.com/watch?v=Qn0h5KMs-Uk
+10 Transit train passing through Vilnius (2:26)         https://www.youtube.com/watch?v=jYOKEQYepuY
+11 Life by the bridge, Panemunė and Sovetsk (5:30)      https://www.youtube.com/watch?v=cvFC-jOshvQ
+12 Sovetsk, August 2026 (3:54)                          https://www.youtube.com/watch?v=xIbxqShyAZQ
+13 Sovetsk, February 2026 (6:43)                        https://www.youtube.com/watch?v=US0aZ0ZYU7I
+
+*** MUST HAVE - REAL EVENTS ***
+14 20 May 2026, Vilnius shelters: AP (0:59) https://www.youtube.com/watch?v=LnxEHrhVqAM   Kyiv Independent (0:19) https://www.youtube.com/watch?v=DxfKJqASMsg   and people in underground car parks (LRT, Delfi)
+15 15 Sept 2026, drone shot down: AP debris (1:06) https://www.youtube.com/watch?v=MxwU000_C9w   Reuters (0:31) https://www.youtube.com/watch?v=BPNxjYogSvM
+16 Italian Eurofighters at Šiauliai, take-off (NATO or Italian Air Force)
+17 10-11 Nov 2026, night alert: jets or flashes in the sky, phone alert
+18 Evacuation drill "Vyčio skliautas 2026", 25 Sept to 3 Oct: buses, people with bags, hospital (Delfi 2:30) https://www.youtube.com/watch?v=GAKYzDXSU20   Lietuvos rytas (4:07) https://www.youtube.com/watch?v=4lbflBvECBM
+19 Drill in Lazdijai, 3 Oct 2026: tents at the race track (LRT, tv3.lt)
+20 Vilnius drill 2025, train station (6:45)             https://www.youtube.com/watch?v=pEUSER8BsXY
+21 Drill on the transit train, 9 Feb 2026 (1:11)        https://www.youtube.com/watch?v=CkfrjtChSF4
+22 Soviet flag in Vištytis and Ukrainian flags opposite, Dec 2026 (LRT, 21-22 Dec)
+23 Dragon's teeth on the Queen Louise Bridge (Lithuanian Defence Ministry, kam.lt)
+24 Poland border, February-March 2022: queue of cars, families walking (wide shots)
+
+GOOD TO HAVE - 2 or 3 short clips each
+25 Vilnius: drone shots, winter evening, main roads out of the city with traffic
+26 Belarus-Lithuania border: Medininkai or Šalčininkai, cars waiting
+27 Road signs and road near Marijampolė and Vilkaviškis; fuel station at night
+28 Kaliningrad city, winter 2026; Baltiysk; rail ferry Ust-Luga to Baltiysk
+29 Lake Vištytis, border fence with Kaliningrad, watchtower
+30 Russian jets dropping bombs on a range (Russian Defence Ministry, write the date)
+31 Army recruitment office in Moscow, posters
+32 Helsinki harbour ferry; Strasbourg court building; European Court of Human Rights building
+33 Emergency bag being packed, sirens on a roof (Lithuanian fire service, LT72.lt)
+
+RULES
+- No faces of children in close-up. The boy in the car park is not to be searched for.
+- Do not look for private addresses of anyone in the story, above all the Rimkus family and Daniil.
+- No dead bodies, no graves with readable names.
+
+*** PNG PICTURES (AI, copy and paste, one prompt = one image) - folder "TF15_PNG" ***
+Check every image: right shape, nothing cut off, no text, no logo.
+
+p01_car_top
+"Photorealistic plain dark blue family sedan car, seen exactly from directly above (top-down orthographic view), front pointing up, whole car visible and centred, no licence plate, no logo, accurate real-world shape and proportions, soft even daylight, plain light grey background, no shadow on the background, no text, no watermark, ultra sharp, 4:5 portrait, at least 2000 px high."
+
+p02_car_top_white
+"Photorealistic plain white family estate car with a loaded roof box, seen exactly from directly above (top-down orthographic view), front pointing up, whole car visible and centred, no licence plate, no logo, accurate real-world shape and proportions, soft even daylight, plain light grey background, no shadow on the background, no text, no watermark, ultra sharp, 4:5 portrait, at least 2000 px high."
+
+p03_train_top
+"Photorealistic passenger train, one red and grey diesel locomotive and three grey passenger carriages in a straight line, seen exactly from directly above (top-down orthographic view), locomotive at the top, whole train visible and centred, no logo, accurate real-world shape and proportions, soft even daylight, plain light grey background, no shadow on the background, no text, no watermark, ultra sharp, 9:16 portrait, at least 3000 px high."
+
+p04_train_side
+"Photorealistic long-distance railway passenger carriage, grey with a red stripe, exact side view, one door open in the middle showing a dark inside, whole carriage visible and centred, no people, no logo, accurate real-world shape and proportions, soft even daylight, plain light grey background, no shadow on the background, no text, no watermark, ultra sharp, 16:9 landscape, at least 3000 px wide."
+
+p05_key
+"Photorealistic old steel railway carriage key with a square socket end and a T-shaped handle, seen from directly above, whole key visible and centred, worn metal, soft even light, plain light grey background, no shadow on the background, no text, no watermark, ultra sharp, 4:3 landscape, at least 2500 px wide."
+
+p06_fpv_drone
+"Photorealistic small FPV racing drone with four propellers, carbon frame and a small camera at the front, three-quarter view from slightly above, whole drone visible and centred, no payload, no logo, soft even daylight, plain light grey background, no shadow on the background, no text, no watermark, ultra sharp, 4:3 landscape, at least 2500 px wide."
+
+p07_goggles
+"Photorealistic black FPV drone goggles with a head strap next to a radio remote control, seen from slightly above, both objects visible and centred, no logo, soft even light, plain light grey background, no shadow on the background, no text, no watermark, ultra sharp, 4:3 landscape, at least 2500 px wide."
+
+p08_backpack
+"Photorealistic grey emergency backpack standing upright, with a water bottle, a torch, a small radio with an antenna and a first aid pouch in front of it, front view, everything visible and centred, no logo, soft even light, plain light grey background, no shadow on the background, no text, no watermark, ultra sharp, 4:5 portrait, at least 2500 px high."
+
+p09_phone
+"Photorealistic modern black smartphone lying flat, seen exactly from directly above, screen completely plain red, whole phone visible and centred, no logo, no icons, soft even light, plain light grey background, no shadow on the background, no text, no watermark, ultra sharp, 4:5 portrait, at least 2500 px high."
+
+p10_ferry_top
+"Photorealistic large white and blue rail ferry ship, seen exactly from directly above (top-down orthographic view), bow pointing up, whole ship visible and centred, no name, no logo, no flag, accurate real-world shape and proportions, soft even daylight, plain light grey background, no water, no shadow on the background, no text, no watermark, ultra sharp, 9:16 portrait, at least 3000 px high."
+
+p11_bus_top
+"Photorealistic plain red city bus, seen exactly from directly above (top-down orthographic view), front pointing up, whole bus visible and centred, no logo, no number, accurate real-world shape and proportions, soft even daylight, plain light grey background, no shadow on the background, no text, no watermark, ultra sharp, 9:16 portrait, at least 2500 px high."
